@@ -1,0 +1,7 @@
+MY FITNESS — version 1
+1. Décompresser le ZIP et publier les quatre fichiers index.html, manifest.json, sw.js, icon.png dans le même dossier sur un hébergement statique HTTPS indépendant (aucun serveur de données nécessaire).
+2. Ouvrir l'adresse HTTPS dans Safari sur iPhone, attendre le chargement, puis Partager > Sur l'écran d'accueil > Ajouter.
+3. Ouvrir depuis l'icône, puis tester en mode avion. Les données sont locales à cette installation. Aucun service externe n'est appelé par le code.
+4. Ajouter les machines, configurer les programmes A et B, puis démarrer une séance. Valider chaque série et terminer la séance.
+5. Exporter régulièrement la sauvegarde JSON dans Fichiers. Elle contient les photos et données en clair : conserver en lieu sûr. Effacer les données du navigateur peut supprimer l'historique. Les photos sont compressées et le stockage local est limité.
+Le fichier index.html permet également un aperçu sur ordinateur sans hébergement, selon les permissions de stockage du navigateur. Ce n'est pas une installation PWA iPhone.
